@@ -1,0 +1,13 @@
+{
+  "name": "pennant-mark-lab",
+  "description": "A team pennant and the mark left after it is scaled, turned, and rounded.",
+  "version": "2.6.0",
+  "license": "MIT",
+  "main": "index.js",
+  "devDependencies": {
+    "mocha": "10.8.2"
+  },
+  "scripts": {
+    "test": "mocha"
+  }
+}
