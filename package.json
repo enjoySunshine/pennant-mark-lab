@@ -8,6 +8,8 @@
     "mocha": "10.8.2"
   },
   "scripts": {
+    "build:mark": "node scripts/build-pennant-mark.js",
+    "verify:mark": "node scripts/verify-pennant-mark.js",
     "test": "mocha"
   }
 }

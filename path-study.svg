@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="-21 0 60 43" role="img" aria-labelledby="study-title">
+  <title id="study-title">Pennant path transformation study</title>
+  <rect x="-21" y="0" width="60" height="43" fill="#ffffff"/>
+  <g id="native-coordinate-study">
+    <path id="study-base-absolute" data-label="base absolute" d="M2 5L14 5 11 12 14 19 2 19Z" fill="none" stroke="#64748b" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path id="study-scale-then-translate" data-label="scale then translate" d="M8 11L32 11 26 25 32 39 8 39Z" fill="none" stroke="#1d4ed8" stroke-width="0.32" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path id="study-translate-then-scale" data-label="translate then scale" d="M12 12L36 12 30 26 36 40 12 40Z" fill="none" stroke="#be123c" stroke-width="0.32" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.9 0.55"/>
+
+    <path id="study-rotate-origin-rounded" data-label="rotate origin rounded" d="M-5 2l0 12-7-3-7 3 0-12z" fill="none" stroke="#7c3aed" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path id="study-rotate-center-raw" data-label="rotate around 8,12 raw" d="M15 6L15 18 8 15 1 18 1 6.000000000000002Z" fill="none" stroke="#0891b2" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path id="study-skew-45-raw" data-label="skewX 45 raw" d="M6.999999999999999 5L19 5 23 12 33 19 20.999999999999996 19Z" fill="none" stroke="#ea580c" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path id="study-tick-rounded" data-label="small tick one decimal" d="M1.3 3.8l4.5-1.4" fill="none" stroke="#16a34a" stroke-width="0.34" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path id="study-emblem-arc-four" data-label="emblem arc cubic four decimals" d="M8 4C11.3137 4 14 6.6863 14 10" fill="none" stroke="#059669" stroke-width="0.46" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path id="study-ribbon-unshortened" data-label="ribbon S unshortened" d="M2 10C4 4 8 4 10 10 12 16 16 16 18 10" fill="none" stroke="#db2777" stroke-width="0.32" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path id="study-short-arc-unshortened" data-label="short arc T unshortened" d="M1 8Q5 2 9 8 13 14 17 8" fill="none" stroke="#9333ea" stroke-width="0.32" stroke-linecap="round" stroke-linejoin="round"/>
+
+  </g>
+</svg>

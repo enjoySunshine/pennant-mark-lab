@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1040" viewBox="0 0 44 52" role="img" aria-labelledby="pennant-title pennant-desc">
+  <title id="pennant-title">Two enlarged pennant orders with the decomposed emblem arc</title>
+  <desc id="pennant-desc">The scale-first pennant is M8 11L32 11 26 25 32 39 8 39Z. The translate-first pennant is M12 12L36 12 30 26 36 40 12 40Z. The decomposed team-emblem cubic is M8 4C11.3137 4 14 6.6863 14 10; its second control Y is rounded to 6.6863.</desc>
+
+  <rect x="0" y="0" width="44" height="52" fill="#f8fafc"/>
+  <rect x="0.35" y="0.35" width="43.3" height="51.3" rx="1.1" fill="none" stroke="#dbe3ee" stroke-width="0.18"/>
+
+  <g id="order-comparison">
+    <g id="flag-fills" stroke="none">
+      <path id="flag-scale-then-translate-fill" data-order="scale-2-then-translate-4-1"
+            d="M8 11L32 11 26 25 32 39 8 39Z" fill="#2563eb" fill-opacity="0.12"/>
+      <path id="flag-translate-then-scale-fill" data-order="translate-4-1-then-scale-2"
+            d="M12 12L36 12 30 26 36 40 12 40Z" fill="#e11d48" fill-opacity="0.11"/>
+    </g>
+    <g id="flag-strokes" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path id="flag-scale-then-translate" data-order="scale-2-then-translate-4-1" data-points="8,11 32,11 26,25 32,39 8,39"
+            d="M8 11L32 11 26 25 32 39 8 39Z" stroke="#1d4ed8" stroke-width="0.34"/>
+      <path id="flag-translate-then-scale" data-order="translate-4-1-then-scale-2" data-points="12,12 36,12 30,26 36,40 12,40"
+            d="M12 12L36 12 30 26 36 40 12 40Z" stroke="#be123c" stroke-width="0.34"/>
+    </g>
+  </g>
+
+  <g id="decomposed-emblem-arc" aria-label="Decomposed arc rounded to four decimal places">
+    <g id="cubic-control-handles" fill="none" stroke="#047857" stroke-width="0.16" stroke-dasharray="0.45 0.35" opacity="0.58">
+      <path d="M8 4L11.3137 4"/>
+      <path d="M14 10L14 6.6863"/>
+    </g>
+    <path id="emblem-cubic-rounded-four" d="M8 4C11.3137 4 14 6.6863 14 10" fill="none" stroke="#059669" stroke-width="0.46" stroke-linecap="round"/>
+    <g id="arc-endpoints" fill="#ffffff" stroke="#047857" stroke-width="0.2">
+      <circle cx="8" cy="4" r="0.32"/>
+      <circle cx="14" cy="10" r="0.32"/>
+    </g>
+    <g id="arc-control-points">
+      <circle cx="11.3137" cy="4" r="0.34" fill="#047857"/>
+      <circle cx="14" cy="6.6863" r="0.34" fill="#047857"/>
+    </g>
+    <text x="11.3137" y="3.25" text-anchor="middle" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="0.88" fill="#047857">11.3137</text>
+    <text x="14.55" y="6.58" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="1.02" font-weight="700" fill="#047857">y₂ = 6.6863</text>
+  </g>
+
+  <g id="legend" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="0.92" fill="#334155">
+    <rect x="2" y="42.15" width="2.25" height="1.05" rx="0.18" fill="#2563eb" fill-opacity="0.16" stroke="#1d4ed8" stroke-width="0.16"/>
+    <text x="4.9" y="43.02">A scale×2 → translate(+4,+1)  M8 11L32 11 26 25 32 39 8 39Z</text>
+
+    <rect x="2" y="44.35" width="2.25" height="1.05" rx="0.18" fill="#e11d48" fill-opacity="0.15" stroke="#be123c" stroke-width="0.16"/>
+    <text x="4.9" y="45.22">B translate(+4,+1) → scale×2  M12 12L36 12 30 26 36 40 12 40Z</text>
+
+    <line x1="2" y1="47.35" x2="4.25" y2="47.35" stroke="#059669" stroke-width="0.42" stroke-linecap="round"/>
+    <text x="4.9" y="47.68">emblem cubic, 4 dp  M8 4C11.3137 4 14 6.6863 14 10</text>
+
+    <text x="2" y="50.35" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="0.98" fill="#475569">Correct four-decimal rounding keeps the emblem control Y at 6.6863.</text>
+  </g>
+</svg>
